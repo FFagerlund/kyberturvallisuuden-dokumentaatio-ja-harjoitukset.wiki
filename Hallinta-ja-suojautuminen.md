@@ -5,4 +5,5 @@
 Tietoturvallisuuden ja tietosuojan harjoitukset tehdään VMWare-virtuaaliympäristossä:
 
 
-![Verkkoympäristö](https://user-images.githubusercontent.com/111054156/186591437-28d34d3f-c3d7-4d99-a2d2-66869df9e483.png)
+![Verkkoympäristö drawio](https://user-images.githubusercontent.com/111054156/186596506-8e0d85eb-4064-4ebd-95a0-bd2eeb4bd031.png)
+
