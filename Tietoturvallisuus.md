@@ -52,7 +52,7 @@ Miten usein riski todennäkoisetsi realisoituu esim.
 * Vuoden-parin välein 2 pistettä
 * Useammin 3 pistettä
 
-![Riskienevaluointikaavio](https://user-images.githubusercontent.com/111054156/187872654-1bc56d99-bc63-4e72-9bdd-89217d94901c.png)
+![riskien evaluonti drawio](https://user-images.githubusercontent.com/111054156/187885342-2a6003e4-9308-4e5c-9c34-d6c36ee24619.png)
 
 :cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom::cherry_blossom:
 
@@ -64,6 +64,11 @@ Riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla
 * Hyväksytään riski, otetaan tietoisesti riski, koska vahinko on vaaraton tai äärimmäisen harvinainen
 * Pienennetään riskiä, tehdään varotoimenpiteitä, ettei vahinkoa sattuisi -> varaudutaan
 * Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
+
+# RASEKO:n tietojärjestelmät
+***
+
+Rasekolla on n.400 yksittäistä työasemaa, joitakin omia alvelimia sekä pilveen sijoitettuja tietojärjestelmiä. RASEKO:n tietotekniset palvelut ylläpitävät kampuksalueen verkkoja. Internet-yhteyksistä vastaa 3 vuoden välein kilpailutettava operaattori.
 
 
 
