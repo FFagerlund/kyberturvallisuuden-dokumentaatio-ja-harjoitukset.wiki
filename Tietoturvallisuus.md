@@ -29,6 +29,22 @@ Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai ti
 Tiedetään kuka tietojärjestelmiä kayttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä. -> lokijärjestelmät ja sähköinen tunnistus
 eli autentikaatio (authentication). 
 
+# Riskienhallinta
+Tietoturvallisuuden ylläpitö on osa riskienhallintaa. siihen kuuluu riskien tunnistaminen (etsiminen), niiden vaikutusten arviointi (mitä vaikuttaa, jos vahinko tapahtuu)  sekä miten riskeihin reagoidaan.
+
+## Riskitarkoitus
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit ja potentiaaliset riskit
+
+## vaikutusten arviointi
+mitä vahingon tapahtuminen aiheuttaa organisaatiolle. luokitus apuna:
+
+* Hyväksyttävä riski
+* Tavanomainen riski
+* Sietämätön riski
+
+Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
+
+
 
 
 
