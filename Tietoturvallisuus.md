@@ -71,8 +71,14 @@ Riskeihin voi (ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla
 Rasekolla on n.400 yksittäistä työasemaa, joitakin omia alvelimia sekä pilveen sijoitettuja tietojärjestelmiä. RASEKO:n tietotekniset palvelut ylläpitävät kampuksalueen verkkoja. Internet-yhteyksistä vastaa 3 vuoden välein kilpailutettava operaattori.
 
 
-![rasekon tietojärj](https://user-images.githubusercontent.com/111054156/187894894-eae7e9b1-52a4-4028-9356-689a0656f1be.png)
+![rasekon tieto järjestelmä](https://user-images.githubusercontent.com/111054156/187895130-0f49233c-37bd-48d5-8759-8a5fc5f7bdcd.png)
 
+## Riskikartoitus
+Tehtävänä on lähteä ryhmän kanssa miettimään riskejä
+* "mikä tapahtuma voisi vaarantaa tietoturvallisuuden"
+* "Mihin tietoturvallisuuden osa-alueiseen tai - alueisiin se vaikuttaisi?"
+
+Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin
 
 
 
