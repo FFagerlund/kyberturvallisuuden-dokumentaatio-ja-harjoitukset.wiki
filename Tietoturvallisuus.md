@@ -33,17 +33,24 @@ eli autentikaatio (authentication).
 Tietoturvallisuuden ylläpitö on osa riskienhallintaa. siihen kuuluu riskien tunnistaminen (etsiminen), niiden vaikutusten arviointi (mitä vaikuttaa, jos vahinko tapahtuu)  sekä miten riskeihin reagoidaan.
 
 ## Riskitarkoitus
-Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit ja potentiaaliset riskit
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit ja potentiaaliset riskit sekä tulevaisuus eli uhkakuvat. 
 
 ## vaikutusten arviointi
 mitä vahingon tapahtuminen aiheuttaa organisaatiolle. luokitus apuna:
 
-* Hyväksyttävä riski
-* Tavanomainen riski
-* Sietämätön riski
+* Hyväksyttävä riski -> ei vaikutusta toimintaan
+* Tavanomainen riski -> haittaa toimintaa, taloudellisia menetyksiä
+* Sietämätön riski -> toiminta keskeytyy tai päättyy kokonaan, suuria taloudellisia menetyksiä, kenties konkurssi
 
 Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
 
+## Riskin realisoitumisen todennäköisyys
+MIten usein riski todennäkoisetsi realisoituu esim.
+
+* Äärimmäisen harvoin 0 pistettä 
+* N. viiden vuoden sisällä 1 pistettä
+* Vuoden-parin välein 2 pistettä
+* Useammin 3 pistettä
 
 
 
