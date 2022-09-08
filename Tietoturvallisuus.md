@@ -80,6 +80,8 @@ Tehtävänä on lähteä ryhmän kanssa miettimään riskejä
 
 Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin
 
+https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/docs/Pictures/TietoturvaMindMap.png
+
 
 
 
