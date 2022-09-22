@@ -9,3 +9,5 @@ datahakemisto: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Dat
 lokihakemisto: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Data
 väliaikaishakemisto: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Temp
 varmuuskopiot: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Backup
+
+asennuksen initalisaatio tiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112534\ConfigurationFile.ini
