@@ -47,5 +47,10 @@ palvelimella on käytössä seuraavat protokollat:
 |Named Pipes | Enabled|
 |TCP/IP | Enabled|
 
+|Name | Order | Enabled|
+|----|---|---|
+|Shared Memory | 1 | Enabled|
+|TCP/IP | 2 | Enabled|
+|Named Pipes | 3 | Enabled|
 
 
