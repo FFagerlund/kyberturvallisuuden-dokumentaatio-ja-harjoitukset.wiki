@@ -1,8 +1,10 @@
 # SQL server
 
 Verkkoon on asennettu tietokantapalvelin **DBServer1**, joka käyttää microsoft SQL server standard 2019 tietokantamoottoria
-Asennushakemisto
-C:\Program Files\Microsoft SQL Server\
+
+
+```
+Asennushakemisto: C:\Program Files\Microsoft SQL Server\
 instanssi: MSSQLSERVER
 järjestelmätietokannat: C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Data
 tavalliset tietokannat: C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Data
@@ -15,3 +17,9 @@ väliaikaishakemisto: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\O
 varmuuskopiot: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Backup
 
 asennuksen initalisaatio tiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112534\ConfigurationFile.ini
+```
+
+Täydellinen konfiguraation löytyy [tästä](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva2/blob/main/SQLServerConfiguration.txt)
+
+##palomuuri
+Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`
