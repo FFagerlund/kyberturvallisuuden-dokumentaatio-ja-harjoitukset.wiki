@@ -24,12 +24,16 @@ Täydellinen konfiguraation löytyy [tästä](https://github.com/Raision-seudun-
 ## SQL server palvelutilit
 Tietopalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset: 
 
-## Palomuuri
-Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`
-
 |Name          |   Type   | Description |
 |--------------|----------|-------------|
 | DBAgent      |  user    | Hallinta-agentti  |
 |DBAnalysis    |  user    | SQL server analysis service|
 |DBIntegration |  user    | SQL integration services (SIS)|
 |DBserver      |  user    | SQL Server Database engine|
+
+## Palomuuri
+Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`
+
+| Name | Group | Profile | Enabled | Action | Override | Program | Local Address | Remote Address | Protocol | Local Port | Remote Port | Authorized Users | Authorized Computers | Authorized Local Principals | Local User Owner | Application Package |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SQL Server | | Domain | Yes |    Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any |  
