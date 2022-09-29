@@ -21,5 +21,8 @@ asennuksen initalisaatio tiedosto: C:\Program Files\Microsoft SQL Server\150\Set
 
 Täydellinen konfiguraation löytyy [tästä](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva2/blob/main/SQLServerConfiguration.txt)
 
-##palomuuri
+## SQL server palvelutilit
+Tietopalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset: 
+
+## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`
