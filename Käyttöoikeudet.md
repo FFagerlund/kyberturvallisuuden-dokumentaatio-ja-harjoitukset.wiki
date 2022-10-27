@@ -6,3 +6,20 @@
 |Roolit|www-sivusto|
 
 
+työtehtävät
+kirjanpitäjä
+
+organisaatio  (osastot, paikkakunnat)
+Turku-käyttäjät
+
+käyttöoikeustasot
+Kanta-admins
+
+Järjestelmä-kohtaisesti (ohjelmistot)
+
+
+
+
+
+
+
