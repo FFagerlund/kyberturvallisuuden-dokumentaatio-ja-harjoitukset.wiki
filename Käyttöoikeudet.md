@@ -17,8 +17,17 @@ Kanta-admins
 
 Järjestelmä-kohtaisesti (ohjelmistot)
 
+***
+```
+Hakemisto --- oikeudet oletuksena periytyy
+           |
+         hakemisto
 
+käyttäjät
+    maksimissaat modify
+    read and execute
 
+```
 
 
 
