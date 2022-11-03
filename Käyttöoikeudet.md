@@ -28,6 +28,8 @@ käyttäjät
     read and execute
 
 ```
+**kielto on vahvempi kuin oikeuden anto**
+
 
 
 
