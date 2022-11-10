@@ -1,0 +1,1 @@
+https://files.gpg4win.org/doc/gpg4win-compendium-en.pdf
