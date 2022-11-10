@@ -5,7 +5,7 @@
 
 ## perus vaatimukset 
 
-* käytettävyys (Usability)
+* käytettävyys/Saatavuus (Usability/Availability)
 
 Apuvälineen tai muun valmistetun esineen, palvelun tai ympäristön helppokäyttöisyyttä tietyn tavoitteen saavuttamiseksi. Käytettävyydellä voidaan myös viitata helppokäyttöisyyttä mittaaviin menetelmiin sekä oppiin niistä periaatteista joita soveltamalla tuotteesta, palvelusta tai ympäristöstä saadaan helppokäyttöisempi.
 
@@ -23,7 +23,7 @@ Luottamuksellisuuteen liittyy laillinen ja eettinen velvollisuus
 
 * Eheys (Integrity)
 
-eheys, tietoturvan yhteydessä tiedon oikeellisuus siinä mielessä, että viestittyä tai talletettua tietoa ei ole muutettu sen jälkeen, kun tiedon todennettu luoja on sitä viimeksi käsitellyt. eheys, tiedonhallinnan yhteydessä tietojen keskinäinen yhteensopivuus ja oikeellisuus tiettyihin ennalta tunnettuihin ehtoihin nähden
+Eheys, tietoturvan yhteydessä tiedon oikeellisuus siinä mielessä, että viestittyä tai talletettua tietoa ei ole muutettu sen jälkeen, kun tiedon todennettu luoja on sitä viimeksi käsitellyt. eheys, tiedonhallinnan yhteydessä tietojen keskinäinen yhteensopivuus ja oikeellisuus tiettyihin ennalta tunnettuihin ehtoihin nähden
 
 ### lisä vaatimukset
 
