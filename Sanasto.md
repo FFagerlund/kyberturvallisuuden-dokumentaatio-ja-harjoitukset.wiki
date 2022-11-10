@@ -38,4 +38,9 @@ Eheyttä edistetään [tarkistussummilla](https://fi.wikipedia.org/wiki/Tarkistu
 
 Henkilö ei voi menestyksellisesti kiistää tekoa, jonka hän on tehnyt
 
-## pääsynvalvonta
+## pääsynvalvonta (Access control)
+
+Käyttöoikeuksien hallinta tai pääsynvalvonta tarkoittaa fyysisessä turvallisuudessa ja tietoturvassa rajoitettua valikoivaa pääsyä paikkaan tai resurssiin.
+
+
+![image](https://user-images.githubusercontent.com/111054156/201050353-1baf56a0-b596-4854-9886-51d1cc02e0d8.png)
