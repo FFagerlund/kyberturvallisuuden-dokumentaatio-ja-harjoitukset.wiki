@@ -1,6 +1,8 @@
 [sanastoa](https://turvallisuuskomitea.fi/wp-content/uploads/2018/06/Kyberturvallisuuden-sanasto.pdf)
 
 ![image](https://user-images.githubusercontent.com/111054156/201047905-5c3efb83-50a9-4f28-aaf2-b892526eec72.png)
+![image](https://user-images.githubusercontent.com/111054156/201053690-f9046bef-430b-4e7e-a037-9f16bef842c5.png)
+
 
 
 # perus vaatimukset 
@@ -31,7 +33,6 @@ Luottamuksellisuuteen liittyy laillinen ja eettinen velvollisuus
 ![image](https://user-images.githubusercontent.com/111054156/201046798-a29347ff-40e9-452a-9ddb-972cabc7ce55.png)
 
 Luottamuksellisuutta voidaan parantaa [salauksella](https://fi.wikipedia.org/wiki/Salaus) ja [pääsynhallinnalla](https://fi.wikipedia.org/wiki/P%C3%A4%C3%A4synhallinta).
-
 
 ## Eheys (Integrity)
 
