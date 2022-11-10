@@ -13,4 +13,4 @@
 
 * kiistämättömyys
 
-* pääsyn valvonta
+* pääsynvalvonta
