@@ -18,7 +18,7 @@ Tiedot ovat vain niihin oikeutettujen henkilöiden käytössä. -> käyttöoikeu
 Tiedot ovat vain paikkaansa pitäviä ja liittyvät toisiinsa oikealla tavalla.
 
 ## Käytettävyys
-Tiedot ovat tarvitsijan saataviööa järjellisessä ajassa. Tiedot eivät pääse häviämään tai yhteydet
+Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse häviämään tai yhteydet
 tietovarastoihin eviät katkea liian pitkäksi ajaksi.
 
 ## Pääsynvalvonta
