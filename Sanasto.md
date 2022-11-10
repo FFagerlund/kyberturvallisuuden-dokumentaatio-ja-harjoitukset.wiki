@@ -1,5 +1,5 @@
+[sanastoa](https://turvallisuuskomitea.fi/wp-content/uploads/2018/06/Kyberturvallisuuden-sanasto.pdf)
 ```
-
 perus vaatimukset 
 käytettävyys
 
