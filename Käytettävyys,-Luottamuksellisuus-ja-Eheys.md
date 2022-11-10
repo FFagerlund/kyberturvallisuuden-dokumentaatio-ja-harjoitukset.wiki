@@ -11,9 +11,16 @@ Apuvälineen tai muun valmistetun esineen, palvelun tai ympäristön helppokäyt
 
 ![image](https://user-images.githubusercontent.com/111054156/201044612-1e19ea17-43f2-4dda-9742-bf847c0711ad.png)
 ![image](https://user-images.githubusercontent.com/111054156/201044020-35f9f7d1-286c-492f-925e-6d26d61cc90d.png)
+![image](https://user-images.githubusercontent.com/111054156/201052784-d6db5778-94a3-4373-8f87-7edfb0e24dc3.png)
+
 
 
 Saatavuus edellyttää riittävän tiedonsiirtokapasiteetin varaamista.
+
+Miksi kannattaa parantaa käytettävyyttä =
+Teknisen tuen väheneminen
+Käyttäjällä mahdollisuus keskittyä olennaiseen
+
 
 ## luottamuksellisuus (Confidentiality)
 
