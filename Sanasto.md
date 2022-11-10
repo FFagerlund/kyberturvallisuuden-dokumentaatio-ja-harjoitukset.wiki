@@ -44,3 +44,4 @@ Käyttöoikeuksien hallinta tai pääsynvalvonta tarkoittaa fyysisessä turvalli
 
 
 ![image](https://user-images.githubusercontent.com/111054156/201050353-1baf56a0-b596-4854-9886-51d1cc02e0d8.png)
+![image](https://user-images.githubusercontent.com/111054156/201050693-ae5f5294-86ff-466f-8aaf-6b22a4e89a92.png)
