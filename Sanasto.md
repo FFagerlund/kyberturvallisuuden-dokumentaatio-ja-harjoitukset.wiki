@@ -11,7 +11,8 @@ Apuvälineen tai muun valmistetun esineen, palvelun tai ympäristön helppokäyt
 
 * luottamuksellisuus (Confidentiality)
 
-Luottamuksellisuus tarkoittaa tietojen pitämistä vain siihen oikeutettujen saatavilla: kukaan sivullinen ei saa tietoa.Termillä on merkitystä [tietoturvan](https://fi.wikipedia.org/wiki/Tietoturva) soveltamisessa: [henkilötietojen](https://fi.wikipedia.org/wiki/Henkil%C3%B6tieto) käsittelyn oltava luottamuksellista ja turvallista
+Luottamuksellisuus tarkoittaa tietojen pitämistä vain siihen oikeutettujen saatavilla: kukaan sivullinen ei saa tietoa. 
+Termillä on merkitystä [tietoturvan](https://fi.wikipedia.org/wiki/Tietoturva) soveltamisessa: [henkilötietojen](https://fi.wikipedia.org/wiki/Henkil%C3%B6tieto) käsittelyn oltava luottamuksellista ja turvallista.
 Luottamuksellisuuteen liittyy laillinen ja eettinen velvollisuus
 * eheys
 
