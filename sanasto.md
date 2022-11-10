@@ -1,5 +1,4 @@
 ```
-salataan tiedosto itse itselle
 
 perus vaatimukset 
 käytettävyys
