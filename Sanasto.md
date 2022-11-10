@@ -1,17 +1,16 @@
 [sanastoa](https://turvallisuuskomitea.fi/wp-content/uploads/2018/06/Kyberturvallisuuden-sanasto.pdf)
-```
+
 ## perus vaatimukset 
 
-käytettävyys
+* käytettävyys
 
-luottamuksellisuus
-tiedot ei joudu väriin käsiin
+* luottamuksellisuus
+~tiedot ei joudu väriin käsiin
 
-eheys
+* eheys
 
 ### lisä vaatimukset
 
-kiistämättömyys
+* kiistämättömyys
 
-pääsyn valvonta
-```
+* pääsyn valvonta
