@@ -1,5 +1,8 @@
 [sanastoa](https://turvallisuuskomitea.fi/wp-content/uploads/2018/06/Kyberturvallisuuden-sanasto.pdf)
 
+![image](https://user-images.githubusercontent.com/111054156/201047905-5c3efb83-50a9-4f28-aaf2-b892526eec72.png)
+
+
 ## perus vaatimukset 
 
 * käytettävyys (Usability)
@@ -14,7 +17,13 @@ Apuvälineen tai muun valmistetun esineen, palvelun tai ympäristön helppokäyt
 Luottamuksellisuus tarkoittaa tietojen pitämistä vain siihen oikeutettujen saatavilla: kukaan sivullinen ei saa tietoa. 
 Termillä on merkitystä [tietoturvan](https://fi.wikipedia.org/wiki/Tietoturva) soveltamisessa: [henkilötietojen](https://fi.wikipedia.org/wiki/Henkil%C3%B6tieto) käsittelyn oltava luottamuksellista ja turvallista.
 Luottamuksellisuuteen liittyy laillinen ja eettinen velvollisuus
-* eheys
+
+![image](https://user-images.githubusercontent.com/111054156/201046798-a29347ff-40e9-452a-9ddb-972cabc7ce55.png)
+
+
+* Eheys (Integrity)
+
+eheys, tietoturvan yhteydessä tiedon oikeellisuus siinä mielessä, että viestittyä tai talletettua tietoa ei ole muutettu sen jälkeen, kun tiedon todennettu luoja on sitä viimeksi käsitellyt. eheys, tiedonhallinnan yhteydessä tietojen keskinäinen yhteensopivuus ja oikeellisuus tiettyihin ennalta tunnettuihin ehtoihin nähden
 
 ### lisä vaatimukset
 
