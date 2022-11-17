@@ -41,7 +41,7 @@ Matemaatikko Marian Rejewski päätteli Enigman pyörien sisällä olevan johdot
 * Symmetrinen avaimen salaus: Käyttää samaa avainta viestin salaukseen ja salauksen purkamiseen.
 * Epäsymmetrisen avaimen salaus: Käyttää kahta eri avainta viestin salaamiseen ja salauksen purkamiseen.
 
-* Vanhat salaustekniikat käyttävät yleensä symmetristä salausta.
+> Vanhat salaustekniikat käyttävät yleensä symmetristä salausta.
 
 
 # 3. Mihin perustuu väite, että jokin kryptosysteemi on turvallinen tai turvaton?
@@ -49,12 +49,63 @@ Matemaatikko Marian Rejewski päätteli Enigman pyörien sisällä olevan johdot
 Väite perustuu siihen, että kryptosysteemi on turvaton, jos se on helppo murtaa (käytetään heikkoa salausta ja salausavaimia) ja turvallinen jos se on vaikea murtaa (käytetään esim. epäsymmetristä salausta).
 
 
-4. Mitä tarkoittaa yksisuuntainen funktio ja miten se toimii? Miksi ja mihin yksisuuntaisia funktioita käytetään?
+# 4. Mitä tarkoittaa yksisuuntainen funktio ja miten se toimii? Miksi ja mihin yksisuuntaisia funktioita käytetään?
 
 Yleisesti sanottuna funktio on yksisuuntainen, jos funktio X:n on helppo toteuttaa Y, mutta vaikea invertoida sitä.
 
-
 Niitä käytetään viestien todentamisessa ja digitaalisissa allekirjoituksissa.
+
+
+
+
+# 5. Millaisia erilaisia hyökkäyksiä kryptosysteemejä kohtaan voidaan tehdä? Mitä seuraavat hyökkäystyypit ovat? Mitä ja mihin niitä käytetään? (crypto-it.net/eng/attacks ja https://www.opensourceforu.com/2013/05/cyber-attacks-explained-cryptographic-attacks/ ) 
+
+* known-plaintext attack
+
+KPA on salausanalyysin hyökkäysmalli, jossa hyökkääjällä on pääsy sekä selkeään tekstiin että sen salattuun versioon (salateksti).Sitä käytetään paljastamaan lisää salaisia ​​tietoja, kuten salaisia ​​avaimia ja koodikirjoja.
+
+* chosen-plaintext attack 
+
+CPA on salausanalyysin hyökkäysmalli, joka olettaa, että hyökkääjä voi saada salaustekstit selväkielisille teksteille. Hyökkäyksen tavoitteena on saada tietoa, joka vähentää salausjärjestelmän turvallisuutta.
+
+* ciphertext-only attack 
+
+COA on salausanalyysin hyökkäysmalli, jossa hyökkääjällä oletetaan olevan pääsy vain salatekstien joukkoon.
+
+* chosen-key attack 
+
+* Brute force 
+
+* DoS/DDoS 
+
+* man-in-the-middle 
+
+* attack on two-time pad 
+
+* KRACK attack 
+
+* Frequency analysis 
+
+* Meet-in-the-middle attack 
+
+* Replay attack 
+
+* Homograph attack 
+
+* Dictionary attack
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ### Sources
