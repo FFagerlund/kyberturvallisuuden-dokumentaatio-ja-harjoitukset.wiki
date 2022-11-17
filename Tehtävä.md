@@ -9,7 +9,11 @@ Kryptaus muuntaa tekstin ns. salatekstiksi (ciphertext), eli tavallinen selkokie
 
 ![image](https://user-images.githubusercontent.com/111054156/202390801-3400aa1e-d79d-4695-9c7d-b2bc3851bba9.png)
 
-2. 
+2. Millaisia erilaisia kryptojärjestelmiä historian saatossa on ollut? Mitä samaa ja mitä eriä niissä on? Mitä eroa on esimerkiksi symmetrisessä ja epäsymmetrisessä salauksessa? 
+
+Rooman armeija käytti Caesar Shift -salausta
+
+
 
 
 
