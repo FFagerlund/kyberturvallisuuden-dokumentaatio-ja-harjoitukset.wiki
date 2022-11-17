@@ -1,4 +1,4 @@
-1. Mitä tarkoittaa kryptojärjestelmä? Millaisista erilaisista algoritmeista kryptojärjestelmä koostuu? Mikä on kunkin algoritmin tehtävä kryptosysteemissä? (engl. Cryptosystem)
+# 1. Mitä tarkoittaa kryptojärjestelmä? Millaisista erilaisista algoritmeista kryptojärjestelmä koostuu? Mikä on kunkin algoritmin tehtävä kryptosysteemissä? (engl. Cryptosystem)
 
 Kryptojärjestelmä on malli/rakenne, joka salaa tietoa lähettäjältä vastaanottajalle. Se koostuu algoritmeistä: yksi salausavaimen generointiin (encrypt) ja viestin salaukseen ja yksi viestin purkamiseen (decryption).
 
@@ -9,9 +9,44 @@ Kryptaus muuntaa tekstin ns. salatekstiksi (ciphertext), eli tavallinen selkokie
 
 ![image](https://user-images.githubusercontent.com/111054156/202390801-3400aa1e-d79d-4695-9c7d-b2bc3851bba9.png)
 
-2. Millaisia erilaisia kryptojärjestelmiä historian saatossa on ollut? Mitä samaa ja mitä eriä niissä on? Mitä eroa on esimerkiksi symmetrisessä ja epäsymmetrisessä salauksessa? 
+# 2. Millaisia erilaisia kryptojärjestelmiä historian saatossa on ollut? Mitä samaa ja mitä eriä niissä on? Mitä eroa on esimerkiksi symmetrisessä ja epäsymmetrisessä salauksessa? 
 
-Rooman armeija käytti Caesar Shift -salausta
+### Caesar Shift
+
+Rooman armeija käytti Caesar Shift -salausta eli kirjain korvataan toisella kirjaimella. Vastaanottajalla täytyy olla tieto siitä, että mikä kirjain korvataan milläkin kirjaimella.
+
+Salakirjoitus on tavallinen aakkosto, jota on käännetty vasemmalle tai oikealle tietyn määrän. Esimerkiksi tässä on Caesar-salaus, joka käyttää kolmen paikan kiertoa vasemmalle, mikä vastaa 23:n siirtoa oikealle.
+
+![image](https://user-images.githubusercontent.com/111054156/202394317-f4cb9c4c-ed5c-4934-aa0c-cd6bb9e62a1f.png)
+
+
+### The Enigma Code
+
+Enigma oli salauslaite, jota natsi-Saksan sotilaskomento käytti koodaamaan strategisia viestejä ennen toista maailmansotaa ja sen aikana.
+
+Enigma-kone tuotti koodattuja viestejä. Kirjoituskoneen kaltaisen näppäimistön sähköiset signaalit ohjattiin useiden pyörivien pyörien sekä liitäntälevyn läpi, jotka salasivat lähtöä, mutta tekivät sen tavalla, joka oli tulkittavissa oikeilla asetuksilla. Kaikilla koneen käyttäjillä piti olla joka aamu samat asetukset sillä salausta muutettiin päivittäin.
+
+Matemaatikko Marian Rejewski päätteli Enigman pyörien sisällä olevan johdotuskuvion Ranskan salaisen palvelun toimittamien Enigman käyttöohjeiden avulla.
+
+![image](https://user-images.githubusercontent.com/111054156/202400221-a681d678-e85f-4362-bb4c-cc333f1ceac6.png)
+![image](https://user-images.githubusercontent.com/111054156/202400293-f4450a9a-28d0-4065-841e-b33650d77cb9.png)
+
+## Erot ja yhtäläisyydet
+
+|Erot|yhtäläisyydet|
+|---|---|
+|salaustekniikka| pystyy murtamaan|
+| Eri purkutapa | vastaanottajalla purkuavain|
+
+
+# 3. Mihin perustuu väite, että jokin kryptosysteemi on turvallinen tai turvaton?
+
+
+
+
+
+
+
 
 
 
