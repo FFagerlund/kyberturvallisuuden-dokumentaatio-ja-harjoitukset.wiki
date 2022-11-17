@@ -7,6 +7,8 @@ Kryptaus muuntaa tekstin ns. salatekstiksi (ciphertext), eli tavallinen selkokie
 
 ![Untitled Diagramm drawio](https://user-images.githubusercontent.com/111054156/202388019-bbe2b1cc-96c6-4a86-8536-a3fc91cae039.png)
 
+![image](https://user-images.githubusercontent.com/111054156/202390801-3400aa1e-d79d-4695-9c7d-b2bc3851bba9.png)
+
 2. 
 
 
