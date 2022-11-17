@@ -38,12 +38,23 @@ Matemaatikko Marian Rejewski päätteli Enigman pyörien sisällä olevan johdot
 |salaustekniikka| pystyy murtamaan|
 | Eri purkutapa | vastaanottajalla purkuavain|
 
+* Symmetrinen avaimen salaus: Käyttää samaa avainta viestin salaukseen ja salauksen purkamiseen.
+* Epäsymmetrisen avaimen salaus: Käyttää kahta eri avainta viestin salaamiseen ja salauksen purkamiseen.
+
+* Vanhat salaustekniikat käyttävät yleensä symmetristä salausta.
+
 
 # 3. Mihin perustuu väite, että jokin kryptosysteemi on turvallinen tai turvaton?
 
 
+Kryptosysteemi on turvaton jos se on helppo murtaa ja käytetään heikkoja avaimia esim. Ceasar-salaus
 
 
+
+### Sources
+
+[salakirjoitusmenetelmät](https://www.secmeter.com/salakirjoitusmenetelmat.html)
+[Salauksen historia](https://interestingengineering.com/innovation/11-cryptographic-methods-that-marked-history-from-the-caesar-cipher-to-enigma-code-and-beyond)
 
 
 
