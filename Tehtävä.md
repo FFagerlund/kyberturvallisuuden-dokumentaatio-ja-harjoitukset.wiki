@@ -46,15 +46,22 @@ Matemaatikko Marian Rejewski päätteli Enigman pyörien sisällä olevan johdot
 
 # 3. Mihin perustuu väite, että jokin kryptosysteemi on turvallinen tai turvaton?
 
+Väite perustuu siihen, että kryptosysteemi on turvaton, jos se on helppo murtaa (käytetään heikkoa salausta ja salausavaimia) ja turvallinen jos se on vaikea murtaa (käytetään esim. epäsymmetristä salausta).
 
-Kryptosysteemi on turvaton jos se on helppo murtaa ja käytetään heikkoja avaimia esim. Ceasar-salaus
 
+4. Mitä tarkoittaa yksisuuntainen funktio ja miten se toimii? Miksi ja mihin yksisuuntaisia funktioita käytetään?
+
+Yleisesti sanottuna funktio on yksisuuntainen, jos funktio X:n on helppo toteuttaa Y, mutta vaikea invertoida sitä.
+
+
+Niitä käytetään viestien todentamisessa ja digitaalisissa allekirjoituksissa.
 
 
 ### Sources
 
-[salakirjoitusmenetelmät](https://www.secmeter.com/salakirjoitusmenetelmat.html)
-[Salauksen historia](https://interestingengineering.com/innovation/11-cryptographic-methods-that-marked-history-from-the-caesar-cipher-to-enigma-code-and-beyond)
+* [Salauksen historia](https://interestingengineering.com/innovation/11-cryptographic-methods-that-marked-history-from-the-caesar-cipher-to-enigma-code-and-beyond)
+* [salakirjoitusmenetelmät](https://www.secmeter.com/salakirjoitusmenetelmat.html)
+
 
 
 
