@@ -1,3 +1,5 @@
+[mindmap](https://github.com/eeroleppalehto/Kyberturvallisuus/blob/main/docs/Pictures/TietoturvaMindMap.png)
+
 [sanastoa](https://turvallisuuskomitea.fi/wp-content/uploads/2018/06/Kyberturvallisuuden-sanasto.pdf)
 
 ![image](https://user-images.githubusercontent.com/111054156/201047905-5c3efb83-50a9-4f28-aaf2-b892526eec72.png)
